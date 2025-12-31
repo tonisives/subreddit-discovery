@@ -1,0 +1,20 @@
+{
+  "name": "subreddit-discovery",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "build": "swc src -d dist --strip-leading-paths && tsc-alias",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "shared": "workspace:^",
+    "fp-ts": "^2.16.10",
+    "ti-fptsu": "^3.0.1",
+    "postgres": "^3.4.5",
+    "jst-logger": "2.2.0"
+  },
+  "devDependencies": {
+    "tsc-alias": "^1.8.10"
+  }
+}
